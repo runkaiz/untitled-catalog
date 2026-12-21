@@ -1,6 +1,7 @@
 {
 	"name": "untitled-catalog",
 	"version": "0.0.1",
+	"license": "SEE LICENSE IN LICENSE",
 	"scripts": {
 		"dev": "svelte-kit dev",
 		"build": "svelte-kit build",
